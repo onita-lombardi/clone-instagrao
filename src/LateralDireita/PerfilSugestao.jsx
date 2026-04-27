@@ -4,14 +4,14 @@ export default function PerfilSugestao(props) {
             <div className="dadosEImgPerfilSugestao">
 
                 <div className="profileImageSugestao">
-                    <img src={props.profileImage} alt="Profile" />
+                    <img src={props.profileImage} alt="Profile" loading="lazy"/>
                 </div>
 
                 <div className="dadosPerfilSugestao">
                     <span className="cursor">{props.nomePerfil}</span>
                     <div className="perfilAmigosComum">
                         <div className="profileImageAmigoComum">
-                            <img src={props.profileImageAmigoComum} alt="Profile" />
+                            <img src={props.profileImageAmigoComum} alt="Profile" loading="lazy"/>
                         </div>
                         <span className="corCinza">Seguido(a) por {props.nomePerfilAmigoComum}</span>
                     </div>

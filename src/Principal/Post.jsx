@@ -30,7 +30,7 @@ export default function Post(props) {
             <div className="post_header">
                 <div className="dadosPerfilPost">
                     <div className="imgPerfilPost cursor">
-                        <img src={props.profileImage} alt="Profile"/>
+                        <img src={props.profileImage} alt="Profile" loading="lazy"/>
                     </div>
                     <span className="cursor">{props.username}</span>
                     <span className="iconeVerificado cursor">{props.verificado ? <MdVerified className="centralizado" /> : ""}</span>
@@ -44,7 +44,7 @@ export default function Post(props) {
                 </div>
             </div>
 
-            <img src={props.postImage} alt="Post" className="post_image" />
+            <img src={props.postImage} alt="Post" className="post_image" loading="lazy"/>
 
             <div className="post_footer">
                 <div className="botoesJuntos">

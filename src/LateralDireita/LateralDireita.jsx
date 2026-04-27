@@ -18,7 +18,7 @@ export default function LateralDireita() {
             <div className="usuarioPerfil">
                 <div className="perfilEImg">
                     <div className="imgPerfil">
-                        <img src={borboleta} alt="Profile" />
+                        <img src={borboleta} alt="Profile" loading="lazy"/>
                     </div>
                     <div className="usuarioDados">
                         <span className="nomeDeUsuario">asas.da.luz</span>
