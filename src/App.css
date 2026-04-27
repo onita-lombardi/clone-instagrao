@@ -1,0 +1,41 @@
+.App{
+  display: flex;
+  flex-direction: row;
+  height: 100vh; /*vh % da altura da tela*/ 
+  overflow: hidden;
+  background-color: var(--cor-fundo);
+}
+
+.LateralEsquerda {
+    display: flex;
+    flex-direction: column; 
+    justify-content: space-between;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    width: 20vw; /* vw % da largura da tela */
+    height: 100vh;
+  }
+
+.LateralEsquerda:hover li .menu{
+  opacity: 1;
+}
+
+.Principal{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 50vw;
+}
+
+.LateralDireita{
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: 30vw;
+}
+
+.Scroll{
+  display: flex;
+  overflow-y: auto;
+  height: 100vh;
+}

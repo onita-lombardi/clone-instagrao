@@ -1,0 +1,233 @@
+.LateralDireita {
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+    display: flex;
+    flex-direction: column;
+}
+
+.imgPerfil {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid var(--cor-hover);
+}
+
+.imgPerfil img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.nomeDeUsuario {
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.nomePerfil {
+    font-size: 1rem;
+}
+
+.mudar {
+    color: var(--cor-azul);
+    cursor: pointer;
+}
+
+.mudar:hover {
+    text-decoration: underline;
+}
+
+.usuarioDados {
+    display: flex;
+    flex-direction: column;
+}
+
+.usuarioPerfil {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 10px;
+    width: 80%;
+}
+
+.perfilEImg {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.titulosecaosugestao {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: bold;
+    padding: 0 10px;
+    gap: 10px;
+    width: 80%;
+}
+
+.verTudo {
+    font-weight: lighter;
+    font-size: 0.9rem;
+}
+
+.verTudo:hover {
+    color: #808284;
+}
+
+/* --- Perfil Sugestão --- */
+
+.sugestoes{
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    padding: 20px 10px 30px 10px;
+    gap: 20px;
+}
+
+.sugestaoPerfil {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--cor-texto);
+    /* gap: 10px; */
+}
+
+.profileImageSugestao {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid var(--cor-hover);
+}
+
+.profileImageSugestao img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.profileImageAmigoComum {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid var(--cor-hover);
+}
+
+.profileImageAmigoComum img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.perfilAmigosComum{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: lighter;
+    font-size: 0.9rem;
+}
+
+.dadosEImgPerfilSugestao{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.dadosPerfilSugestao{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-weight: bold;
+}
+
+.cursor{
+    cursor: pointer;
+}
+
+.seguirSugestao{
+    font-size: 0.9rem;
+    color: var(--cor-azul);
+}
+
+.seguirSugestao:hover{
+    color: var(--cor-azul-hover);
+}
+
+/* --- Campo Mensagem --- */
+
+.campoMensagem{
+    position:absolute;
+    bottom: 30px;
+    right: 100px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    color: var(--cor-texto);
+    background-color: #212328;
+    border-radius: 50px;
+    width: 250px;
+    height: 50px;
+    font-size: 1rem;
+    font-weight: bold;
+    border: 1px solid var(--cor-hover);
+}
+
+.campoMensagem:hover{
+    background-color: var(--cor-hover);
+}
+
+.IconeMessage{
+    transform: rotate(-25deg);
+}
+
+.tamanhoIconeMessagem{
+    font-size: 1.5rem;
+}
+
+/* --- Capition --- */
+.capitionLateralDireita{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 0px 10px;
+    width: 80%;
+    font-size: 0.8rem;
+    color: var(--cor-texto-cinza);
+}
+
+.corCinza{
+    color: var(--cor-texto-cinza);
+}
+
+.direitos{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 0 3px;
+    width: 100%;
+}
+
+.captionHover:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.aumentar{
+    display: flex;
+    padding: 0 4px;
+    width: 100%;
+}
